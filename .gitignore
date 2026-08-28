@@ -1,0 +1,23 @@
+# Virtual Environment
+myvenv/
+venv/
+.venv/
+env/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# DVC Tracked Artifacts & Data (Managed by DVC, not Git)
+/data/
+/model.pkl
+/metrics.json
+
+# IDE & OS Specific Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
